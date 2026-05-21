@@ -1,0 +1,27 @@
+JOHN DOE
+Email: john.doe@email.com | Phone: (555) 123-4567
+
+SUMMARY
+Motivated software developer with 2 years of experience in Python and web development.
+Strong teamwork and communication skills. Passionate about AI and machine learning projects.
+
+SKILLS
+- Python, Java, JavaScript
+- Machine Learning, SQL, Git
+- React, Docker, AWS basics
+- Problem solving and agile methodology
+
+EXPERIENCE
+Junior Software Developer | Tech Company Inc. | 2022 - Present
+- Built web applications using Python and React
+- Worked on data science and ML prototypes for internal tools
+- Collaborated with cross-functional teams on agile sprints
+- Led a small project to automate reporting (teamwork, leadership)
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University | 2018 - 2022
+
+PROJECTS
+- Resume keyword matcher (Python, NLP basics)
+- Student portal API (Java, SQL)
